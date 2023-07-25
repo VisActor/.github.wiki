@@ -1,0 +1,2 @@
+1. [VisActor — Narrative-oriented Intelligent Visualization Solution](https://visactor.medium.com/visactor-narrative-oriented-intelligent-visualization-solution-6c6e80ce0580)
+2. [VisActor——面向叙事的智能可视化解决方案](https://zhuanlan.zhihu.com/p/645761556)
